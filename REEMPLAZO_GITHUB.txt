@@ -1,0 +1,15 @@
+ARCHIVOS CORREGIDOS PARA EL REPOSITORIO simulacros-ics
+
+Copie el contenido de esta carpeta sobre la raíz del repositorio y confirme la sustitución de los archivos existentes.
+Respete la ruta de la carpeta assets.
+
+Archivos incluidos:
+- app.js: cabecera con Forum a la izquierda y UGT a la derecha.
+- app.css: tamaño, alineación móvil y conservación de proporciones.
+- sw.js: nueva versión de caché para que GitHub Pages cargue la cabecera corregida.
+- assets/logo-forum-format.jpg: original facilitado por la usuaria (300 × 171 px).
+- assets/logo-ugt.png: original facilitado por la usuaria (417 × 111 px).
+- simulacros-movil.html: versión autónoma actualizada.
+- README.txt: instrucciones actualizadas.
+
+No se modifica data.js ni data.json: los 31 simulacros y las 2.750 preguntas permanecen intactos.

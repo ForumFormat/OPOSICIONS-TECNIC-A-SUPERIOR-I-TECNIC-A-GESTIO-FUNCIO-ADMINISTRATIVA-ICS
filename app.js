@@ -30,7 +30,10 @@
     const attempts=Object.values(h).reduce((n,x)=>n+(x.attempts||0),0);
     const completed=Object.values(h).filter(x=>x.attempts).length;
     return `<header class="hero">
-      <div class="partner-logos" aria-label="Entidades colaboradoras"><img class="partner-logo forum-logo" src="assets/logo-forum-format.jpg" alt="Forum Format"><img class="partner-logo ugt-logo" src="assets/logo-ugt.png" alt="UGT Serveis Públics"></div>
+      <div class="partner-logos" aria-label="Entidades colaboradoras">
+        <div class="logo-slot logo-slot-left"><img class="partner-logo forum-logo" src="assets/logo-forum-format.jpg" alt="Forum Format" width="300" height="171"></div>
+        <div class="logo-slot logo-slot-right"><img class="partner-logo ugt-logo" src="assets/logo-ugt.png" alt="Serveis Públics UGT" width="417" height="111"></div>
+      </div>
       <div class="brand"><div class="brand-mark" aria-hidden="true">✓</div><div><h1>Simulacros ICS</h1><p>Practica, corrige y repasa desde el móvil</p></div></div>
       <div class="hero-stats"><div class="stat"><strong>${DATA.examCount}</strong><span>simulacros</span></div><div class="stat"><strong>${DATA.questionCount.toLocaleString('es-ES')}</strong><span>preguntas</span></div><div class="stat"><strong>${attempts}</strong><span>intentos</span></div></div>
       ${completed ? `<p style="margin-top:12px;font-size:.78rem">Has completado ${completed} de ${DATA.examCount} simulacros.</p>` : ''}
